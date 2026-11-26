@@ -24,7 +24,6 @@ public class BookingIT {
 
     @BeforeEach
     void setUp() {
-       repo.save();
     }
 
     @Test
